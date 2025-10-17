@@ -1,0 +1,6 @@
+@foodapp_HostAddress = http://localhost:5068
+
+GET {{foodapp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
